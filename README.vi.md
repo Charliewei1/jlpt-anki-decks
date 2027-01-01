@@ -30,44 +30,35 @@ Cài [Anki](https://apps.ankiweb.net/), tải tệp theo ngôn ngữ của bạn
 | Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
 | ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
 | Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
-| Português | [jpedlab-jlpt-pt.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pt.apkg) |  |
-| Русский | [jpedlab-jlpt-ru.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ru.apkg) |  |
-| Українська | [jpedlab-jlpt-uk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uk.apkg) |  |
-| Italiano | [jpedlab-jlpt-it.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-it.apkg) |  |
-| Nederlands | [jpedlab-jlpt-nl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-nl.apkg) |  |
-| Polski | [jpedlab-jlpt-pl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pl.apkg) |  |
-| Türkçe | [jpedlab-jlpt-tr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tr.apkg) |  |
-| العربية | [jpedlab-jlpt-ar.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ar.apkg) |  |
-| فارسی | [jpedlab-jlpt-fa.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fa.apkg) |  |
-| اردو | [jpedlab-jlpt-ur.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ur.apkg) |  |
-| हिन्दी | [jpedlab-jlpt-hi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-hi.apkg) |  |
-| বাংলা | [jpedlab-jlpt-bn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-bn.apkg) |  |
-| नेपाली | [jpedlab-jlpt-ne.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ne.apkg) |  |
-| සිංහල | [jpedlab-jlpt-si.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-si.apkg) |  |
-| தமிழ் | [jpedlab-jlpt-ta.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ta.apkg) |  |
-| မြန်မာ | [jpedlab-jlpt-my.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-my.apkg) |  |
-| ខ្មែរ | [jpedlab-jlpt-km.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-km.apkg) |  |
-| ລາວ | [jpedlab-jlpt-lo.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-lo.apkg) |  |
-| Filipino | [jpedlab-jlpt-fil.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fil.apkg) |  |
-| Bahasa Melayu | [jpedlab-jlpt-ms.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ms.apkg) |  |
-| Монгол | [jpedlab-jlpt-mn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-mn.apkg) |  |
-| Oʻzbekcha | [jpedlab-jlpt-uz.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uz.apkg) |  |
-| Қазақша | [jpedlab-jlpt-kk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-kk.apkg) |  |
-| Кыргызча | [jpedlab-jlpt-ky.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ky.apkg) |  |
-| Тоҷикӣ | [jpedlab-jlpt-tg.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tg.apkg) |  |
 
 ## Luyện tập ngoài Anki
 
 Mỗi thẻ mở đúng từ đó trên [JPEdLab](https://jpedlab.com/vi?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1), do chính các giáo viên này làm ra:
+
+![Luyện tập ngoài Anki](images/practice-vi.png)
 
 - **AI hoặc giáo viên kiểm tra từ này**: đọc to và nhận góp ý từ AI hoặc giáo viên thật
 - **Chạm và tìm từ** trong tranh (ở một số thẻ)
 - **Trắc nghiệm từ 4 đáp án**
 - **Bài viết từ**
 
-Bài học, từ vựng và bài quiz miễn phí trên web, [iPhone](https://apps.apple.com/app/id6769813615) và [Android](https://play.google.com/store/apps/details?id=com.jpedlab).
-
 [N5](https://jpedlab.com/vi/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/vi/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/vi/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/vi/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/vi/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## JPEdLab
+
+![JPEdLab](images/jpedlab-vi.png)
+
+JPEdLab dạy tiếng Nhật từ những từ đầu tiên đến JLPT N1 và tiếng Nhật thương mại qua 9 cấp độ miễn phí, với 814 mẫu ngữ pháp và 7,854 từ vựng. Luyện hội thoại cùng AI và nhận góp ý từ giáo viên tiếng Nhật.
+
+- **Khóa học cho mọi mục tiêu**: Từ những từ đầu tiên đến JLPT N1, tiếng Nhật thương mại và cuộc sống ở Nhật.
+- **Thấy rõ từng âm còn sai**: Giáo viên tiếng Nhật nghe bản ghi âm và chỉ ra chính xác chỗ cần sửa: nguyên âm dài, っ nhỏ, nhịp và cao độ.
+- **Từ vựng qua hình ảnh, ngữ pháp từng bước**: Tranh tình huống · Bản đồ ngữ pháp · Thẻ ghi nhớ
+- **Thi thử từ N5 đến N1**: Từ vựng · Ngữ pháp · Đọc hiểu · Nghe hiểu
+- **Viết kanji. Nuôi Buddy lớn lên.**: Chấm chữ viết tay · Mục tiêu mỗi ngày · Chuỗi ngày học
+
+Khóa Tổng hợp (9 cấp độ, 814 mẫu ngữ pháp, 7,854 từ vựng) và Tình huống được học miễn phí. Gói học mở các khóa JLPT, kinh doanh và việc làm, luyện AI không giới hạn và hỏi giáo viên. Dùng trên trình duyệt hoặc ứng dụng iPhone, Android với cùng một tài khoản.
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/vi?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
 ## Cập nhật
 

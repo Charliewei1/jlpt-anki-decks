@@ -30,44 +30,35 @@
 | Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
 | ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
 | Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
-| Português | [jpedlab-jlpt-pt.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pt.apkg) |  |
-| Русский | [jpedlab-jlpt-ru.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ru.apkg) |  |
-| Українська | [jpedlab-jlpt-uk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uk.apkg) |  |
-| Italiano | [jpedlab-jlpt-it.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-it.apkg) |  |
-| Nederlands | [jpedlab-jlpt-nl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-nl.apkg) |  |
-| Polski | [jpedlab-jlpt-pl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pl.apkg) |  |
-| Türkçe | [jpedlab-jlpt-tr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tr.apkg) |  |
-| العربية | [jpedlab-jlpt-ar.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ar.apkg) |  |
-| فارسی | [jpedlab-jlpt-fa.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fa.apkg) |  |
-| اردو | [jpedlab-jlpt-ur.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ur.apkg) |  |
-| हिन्दी | [jpedlab-jlpt-hi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-hi.apkg) |  |
-| বাংলা | [jpedlab-jlpt-bn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-bn.apkg) |  |
-| नेपाली | [jpedlab-jlpt-ne.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ne.apkg) |  |
-| සිංහල | [jpedlab-jlpt-si.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-si.apkg) |  |
-| தமிழ் | [jpedlab-jlpt-ta.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ta.apkg) |  |
-| မြန်မာ | [jpedlab-jlpt-my.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-my.apkg) |  |
-| ខ្មែរ | [jpedlab-jlpt-km.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-km.apkg) |  |
-| ລາວ | [jpedlab-jlpt-lo.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-lo.apkg) |  |
-| Filipino | [jpedlab-jlpt-fil.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fil.apkg) |  |
-| Bahasa Melayu | [jpedlab-jlpt-ms.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ms.apkg) |  |
-| Монгол | [jpedlab-jlpt-mn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-mn.apkg) |  |
-| Oʻzbekcha | [jpedlab-jlpt-uz.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uz.apkg) |  |
-| Қазақша | [jpedlab-jlpt-kk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-kk.apkg) |  |
-| Кыргызча | [jpedlab-jlpt-ky.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ky.apkg) |  |
-| Тоҷикӣ | [jpedlab-jlpt-tg.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tg.apkg) |  |
 
 ## Anki 밖에서 연습하기
 
 모든 카드에서 같은 단어를 [JPEdLab](https://jpedlab.com/ko?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)에서 바로 열 수 있습니다. 같은 일본어 선생님들이 만들었습니다:
+
+![Anki 밖에서 연습하기](images/practice-ko.png)
 
 - **AI·선생님에게 확인받기**: 소리 내어 말하면 AI나 실제 선생님이 알려 줍니다
 - **그림에서 단어 찾기** (일부 카드)
 - **4지선다 단어 퀴즈**
 - **쓰기 퀴즈**
 
-레슨, 단어, 퀴즈는 웹, [iPhone](https://apps.apple.com/app/id6769813615), [Android](https://play.google.com/store/apps/details?id=com.jpedlab)에서 무료입니다.
-
 [N5](https://jpedlab.com/ko/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/ko/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/ko/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/ko/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/ko/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## JPEdLab
+
+![JPEdLab](images/jpedlab-ko.png)
+
+JPEdLab은 첫 단어부터 JLPT N1과 비즈니스 일본어까지 9단계로 배우는 무료 일본어 강의입니다. 문법 814개와 단어 7,854개를 담았고, AI와 회화를 연습하며 일본어 교사의 피드백을 받을 수 있습니다.
+
+- **목표마다 맞는 코스**: 첫 단어부터 JLPT N1, 비즈니스 일본어, 일본 생활까지.
+- **틀린 발음이 눈에 보여요**: 일본어 교사가 녹음을 듣고 고칠 곳을 정확히 표시합니다. 장음, 촉음 っ, 리듬, 억양 등입니다.
+- **단어는 그림으로, 문법은 단계별로**: 장면 일러스트 · 문법 맵 · 플래시카드
+- **N5~N1 모의고사**: 어휘 · 문법 · 독해 · 청해
+- **한자를 쓰고, Buddy를 키우세요**: 손글씨 채점 · 오늘의 목표 · 연속 학습
+
+종합 코스(9단계, 문법 814개, 단어 7,854개)와 생활 장면 코스는 무료입니다. 패스를 사용하면 JLPT·비즈니스·취업 코스, 무제한 AI 연습, 교사 질문을 이용할 수 있습니다. 브라우저나 iPhone·Android 앱에서 같은 계정으로 학습할 수 있습니다.
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/ko?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
 ## 업데이트
 

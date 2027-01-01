@@ -30,44 +30,35 @@
 | Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
 | ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
 | Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
-| Português | [jpedlab-jlpt-pt.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pt.apkg) |  |
-| Русский | [jpedlab-jlpt-ru.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ru.apkg) |  |
-| Українська | [jpedlab-jlpt-uk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uk.apkg) |  |
-| Italiano | [jpedlab-jlpt-it.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-it.apkg) |  |
-| Nederlands | [jpedlab-jlpt-nl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-nl.apkg) |  |
-| Polski | [jpedlab-jlpt-pl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pl.apkg) |  |
-| Türkçe | [jpedlab-jlpt-tr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tr.apkg) |  |
-| العربية | [jpedlab-jlpt-ar.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ar.apkg) |  |
-| فارسی | [jpedlab-jlpt-fa.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fa.apkg) |  |
-| اردو | [jpedlab-jlpt-ur.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ur.apkg) |  |
-| हिन्दी | [jpedlab-jlpt-hi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-hi.apkg) |  |
-| বাংলা | [jpedlab-jlpt-bn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-bn.apkg) |  |
-| नेपाली | [jpedlab-jlpt-ne.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ne.apkg) |  |
-| සිංහල | [jpedlab-jlpt-si.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-si.apkg) |  |
-| தமிழ் | [jpedlab-jlpt-ta.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ta.apkg) |  |
-| မြန်မာ | [jpedlab-jlpt-my.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-my.apkg) |  |
-| ខ្មែរ | [jpedlab-jlpt-km.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-km.apkg) |  |
-| ລາວ | [jpedlab-jlpt-lo.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-lo.apkg) |  |
-| Filipino | [jpedlab-jlpt-fil.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fil.apkg) |  |
-| Bahasa Melayu | [jpedlab-jlpt-ms.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ms.apkg) |  |
-| Монгол | [jpedlab-jlpt-mn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-mn.apkg) |  |
-| Oʻzbekcha | [jpedlab-jlpt-uz.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uz.apkg) |  |
-| Қазақша | [jpedlab-jlpt-kk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-kk.apkg) |  |
-| Кыргызча | [jpedlab-jlpt-ky.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ky.apkg) |  |
-| Тоҷикӣ | [jpedlab-jlpt-tg.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tg.apkg) |  |
 
 ## ฝึกต่อนอก Anki
 
 ทุกการ์ดเปิดคำเดียวกันบน [JPEdLab](https://jpedlab.com/th?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) ได้ทันที สร้างโดยครูกลุ่มเดียวกัน:
+
+![ฝึกต่อนอก Anki](images/practice-th.png)
 
 - **ให้ AI หรือครูตรวจคำนี้**: พูดออกเสียงแล้วรับคำแนะนำจาก AI หรือครูตัวจริง
 - **แตะภาพหาคำศัพท์** (มีในบางการ์ด)
 - **ควิซคำศัพท์ 4 ตัวเลือก**
 - **ควิซเขียนคำ**
 
-บทเรียน คำศัพท์ และควิซใช้ฟรีบนเว็บ [iPhone](https://apps.apple.com/app/id6769813615) และ [Android](https://play.google.com/store/apps/details?id=com.jpedlab)
-
 [N5](https://jpedlab.com/th/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/th/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/th/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/th/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/th/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## JPEdLab
+
+![JPEdLab](images/jpedlab-th.png)
+
+JPEdLab สอนภาษาญี่ปุ่นตั้งแต่คำแรกจนถึง JLPT N1 และภาษาญี่ปุ่นธุรกิจ ใน 9 ระดับที่เรียนฟรี มีไวยากรณ์ 814 รูปแบบและคำศัพท์ 7,854 คำ ฝึกสนทนากับ AI และรับคำแนะนำจากครูสอนภาษาญี่ปุ่น
+
+- **มีคอร์สสำหรับทุกเป้าหมาย**: ตั้งแต่คำแรกจนถึง JLPT N1 ภาษาญี่ปุ่นธุรกิจ และการใช้ชีวิตในญี่ปุ่น
+- **เห็นทุกเสียงที่ยังพูดไม่ถูก**: ครูสอนภาษาญี่ปุ่นจะฟังเสียงที่คุณอัดและชี้จุดที่ต้องแก้ เช่น สระเสียงยาว っ ตัวเล็ก จังหวะ และระดับเสียง
+- **คำศัพท์จากภาพ ไวยากรณ์ทีละขั้น**: ภาพสถานการณ์ · แผนที่ไวยากรณ์ · แฟลชการ์ด
+- **ข้อสอบจำลอง N5 ถึง N1**: คำศัพท์ · ไวยากรณ์ · การอ่าน · การฟัง
+- **เขียนคันจิ เลี้ยง Buddy ให้โต**: ตรวจลายมือ · เป้าหมายรายวัน · เรียนต่อเนื่อง
+
+คอร์สทั่วไป (9 ระดับ ไวยากรณ์ 814 รูปแบบ คำศัพท์ 7,854 คำ) และคอร์สสถานการณ์เรียนฟรี พาสจะปลดล็อกคอร์ส JLPT ธุรกิจ และการทำงาน พร้อมฝึกกับ AI ได้ไม่จำกัดและถามครูได้ ใช้ผ่านเบราว์เซอร์หรือแอป iPhone และ Android ด้วยบัญชีเดียวกัน
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/th?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
 ## อัปเดต
 
