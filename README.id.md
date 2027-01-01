@@ -50,4 +50,4 @@ Impor berkas baru di atas yang lama. Kemajuan belajarmu tetap tersimpan.
 
 JLPT tidak menerbitkan daftar kata resmi, jadi levelnya hanya perkiraan.
 
-© JPEdLab. Gratis untuk belajar pribadi dan di kelas. Mohon jangan menjual atau mengunggah ulang dek ini.
+© JPEdLab. Dek boleh diimpor ke aplikasi belajar pribadimu, seperti Anki. Dilarang menerbitkannya ulang di internet atau memakainya untuk melatih AI.

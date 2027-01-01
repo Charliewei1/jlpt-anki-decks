@@ -50,4 +50,4 @@ Nhập tệp mới đè lên tệp cũ. Tiến độ học vẫn được giữ.
 
 JLPT không công bố danh sách từ chính thức nên cấp độ chỉ mang tính tham khảo.
 
-© JPEdLab. Miễn phí cho tự học và dùng trong lớp. Vui lòng không bán hoặc đăng tải lại.
+© JPEdLab. Bạn có thể nhập bộ thẻ vào ứng dụng học cá nhân như Anki. Không được đăng lại trên mạng hoặc dùng để huấn luyện AI.

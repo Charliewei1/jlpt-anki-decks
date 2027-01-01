@@ -50,4 +50,4 @@ Importez le nouveau fichier par-dessus l'ancien. Votre progression est conservé
 
 Le JLPT ne publie pas de liste officielle : les niveaux sont approximatifs.
 
-© JPEdLab. Gratuit pour l'étude personnelle et en classe. Merci de ne pas vendre ni republier les paquets.
+© JPEdLab. Vous pouvez importer les paquets dans votre application d'étude personnelle, comme Anki. Il est interdit de les republier en ligne ou de les utiliser pour entraîner une IA.

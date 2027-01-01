@@ -50,4 +50,4 @@ Importiere die neue Datei über die alte. Dein Lernfortschritt bleibt erhalten.
 
 Der JLPT veröffentlicht keine offizielle Wortliste, die Stufen sind daher ungefähr.
 
-© JPEdLab. Kostenlos für das eigene Lernen und den Unterricht. Bitte nicht verkaufen oder erneut hochladen.
+© JPEdLab. Du darfst die Decks in deine eigene Lern-App wie Anki importieren. Eine erneute Veröffentlichung im Internet und die Nutzung für KI-Training sind nicht erlaubt.

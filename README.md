@@ -50,4 +50,4 @@ Import the new file over the old one. Your progress stays.
 
 JLPT publishes no official word list, so levels are approximate.
 
-© JPEdLab. Free for personal study and classroom use. Please do not sell or re-upload the decks.
+© JPEdLab. You may import the decks into your own study app, such as Anki. Republishing them online or using them for AI training is not allowed.

@@ -50,4 +50,4 @@ Importa el archivo nuevo sobre el anterior. Tu progreso se conserva.
 
 El JLPT no publica una lista oficial, así que los niveles son aproximados.
 
-© JPEdLab. Gratis para estudio personal y uso en clase. Por favor, no vendas ni vuelvas a subir los mazos.
+© JPEdLab. Puedes importar los mazos a tu app de estudio personal, como Anki. No se permite volver a publicarlos en internet ni usarlos para entrenar IA.
