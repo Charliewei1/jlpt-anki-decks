@@ -1,0 +1,53 @@
+# [JPEdLab] JLPT N5–N1 6537 คำ พร้อมรูปภาพและเสียง
+
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | **ไทย** | [Tiếng Việt](README.vi.md)
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/th?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
+
+**คำศัพท์ JLPT N5–N1 จำนวน 6537 คำ คัดเลือกและเรียบเรียงโดยครูสอนภาษาญี่ปุ่น** จัดเป็น 61 หัวข้อในชีวิตประจำวัน พร้อมความหมายภาษาไทย ใช้ฟรี
+
+![[JPEdLab] JLPT N5–N1 6537 คำ พร้อมรูปภาพและเสียง](images/th.png)
+
+- มีรูปภาพและเสียงทุกคำ
+- ประโยคตัวอย่างพร้อมฟุริงานะ เสียง และคำแปล
+- คำที่เกี่ยวข้อง 3 คำในทุกการ์ด
+- คำละ 2 การ์ด: ญี่ปุ่น → ไทย และ ไทย → ญี่ปุ่น
+- โหมดสว่างและมืด ใช้ได้ทั้งคอมพิวเตอร์ iPhone และ Android
+
+## ดาวน์โหลด
+
+ติดตั้ง [Anki](https://apps.ankiweb.net/) แล้วดาวน์โหลดไฟล์ภาษาของคุณและเปิดไฟล์
+
+| | GitHub | AnkiWeb |
+|---|---|---|
+| English | [jpedlab-jlpt-en.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-en.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1387155911) |
+| 中文 | [jpedlab-jlpt-zh.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/305013964) |
+| 繁體中文 | [jpedlab-jlpt-zh-Hant.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh-Hant.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1207760116) |
+| 한국어 | [jpedlab-jlpt-ko.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ko.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1858568439) |
+| Español | [jpedlab-jlpt-es.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-es.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1425938250) |
+| Français | [jpedlab-jlpt-fr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fr.apkg) |  |
+| Deutsch | [jpedlab-jlpt-de.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-de.apkg) |  |
+| Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
+| ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
+| Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
+
+## ฝึกต่อนอก Anki
+
+ทุกการ์ดเปิดคำเดียวกันบน [JPEdLab](https://jpedlab.com/th?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) ได้ทันที สร้างโดยครูกลุ่มเดียวกัน:
+
+- **ให้ AI หรือครูตรวจคำนี้**: พูดออกเสียงแล้วรับคำแนะนำจาก AI หรือครูตัวจริง
+- **แตะภาพหาคำศัพท์** (มีในบางการ์ด)
+- **ควิซคำศัพท์ 4 ตัวเลือก**
+- **ควิซเขียนคำ**
+
+บทเรียน คำศัพท์ และควิซใช้ฟรีบนเว็บ [iPhone](https://apps.apple.com/app/id6769813615) และ [Android](https://play.google.com/store/apps/details?id=com.jpedlab)
+
+[N5](https://jpedlab.com/th/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/th/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/th/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/th/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/th/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## อัปเดต
+
+นำเข้าไฟล์ใหม่ทับไฟล์เดิมได้เลย ความคืบหน้ายังอยู่ครบ
+
+JLPT ไม่ได้ประกาศรายการคำศัพท์อย่างเป็นทางการ ระดับจึงเป็นค่าประมาณ
+
+© JPEdLab ใช้ฟรีสำหรับเรียนเองและใช้ในห้องเรียน กรุณาอย่าขายหรืออัปโหลดซ้ำ

@@ -1,0 +1,53 @@
+# 【JPEdLab】JLPT N5–N1 精選 6537 字（圖片・發音・例句）
+
+[English](README.md) | [中文](README.zh.md) | **繁體中文** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/zh-Hant?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
+
+**日語老師精選整理的 JLPT N5–N1 單字 6537 個**，依 61 個生活主題排列，附繁體中文解釋，免費使用。
+
+![【JPEdLab】JLPT N5–N1 精選 6537 字（圖片・發音・例句）](images/zh-Hant.png)
+
+- 每個單字都有圖片和發音
+- 例句附假名、發音和翻譯
+- 每張卡片附 3 個相關單字
+- 每個單字兩張卡片：日文→中文、中文→日文
+- 支援淺色和深色模式，電腦、iPhone、Android 都能用
+
+## 下載
+
+先安裝 [Anki](https://apps.ankiweb.net/)，再下載對應語言的檔案並打開。
+
+| | GitHub | AnkiWeb |
+|---|---|---|
+| English | [jpedlab-jlpt-en.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-en.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1387155911) |
+| 中文 | [jpedlab-jlpt-zh.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/305013964) |
+| 繁體中文 | [jpedlab-jlpt-zh-Hant.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh-Hant.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1207760116) |
+| 한국어 | [jpedlab-jlpt-ko.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ko.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1858568439) |
+| Español | [jpedlab-jlpt-es.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-es.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1425938250) |
+| Français | [jpedlab-jlpt-fr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fr.apkg) |  |
+| Deutsch | [jpedlab-jlpt-de.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-de.apkg) |  |
+| Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
+| ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
+| Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
+
+## Anki 之外的練習
+
+每張卡片都能直接打開 [JPEdLab](https://jpedlab.com/zh-Hant?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) 上的同一個單字，由同一批日語老師打造：
+
+- **AI 或老師檢查這個詞**：唸出來，由 AI 或真人老師講評
+- **點圖找單字**：在圖片裡找到它（部分單字可用）
+- **四選一單字測驗**
+- **書寫測驗**
+
+課程、單字和測驗免費，網頁、[iPhone](https://apps.apple.com/app/id6769813615) 和 [Android](https://play.google.com/store/apps/details?id=com.jpedlab) 都能用。
+
+[N5](https://jpedlab.com/zh-Hant/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/zh-Hant/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/zh-Hant/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/zh-Hant/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/zh-Hant/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## 更新
+
+直接匯入新檔案即可，學習進度會保留。
+
+JLPT 沒有公布官方單字表，級別僅供參考。
+
+© JPEdLab。可免費用於個人學習和課堂教學，請勿販售或轉載上傳。

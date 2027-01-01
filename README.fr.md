@@ -1,0 +1,53 @@
+# [JPEdLab] JLPT N5–N1 : 6537 mots, images et audio
+
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | **Français** | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/fr?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
+
+**6537 mots pour le JLPT N5–N1, choisis et classés par des professeurs de japonais** en 61 thèmes du quotidien, avec leur sens en français. Gratuit.
+
+![[JPEdLab] JLPT N5–N1 : 6537 mots, images et audio](images/fr.png)
+
+- Une image et un audio pour chaque mot
+- Une phrase d'exemple avec furigana, audio et traduction
+- Trois mots associés sur chaque carte
+- Deux cartes par mot : japonais → français et français → japonais
+- Modes clair et sombre, sur ordinateur, iPhone et Android
+
+## Télécharger
+
+Installez [Anki](https://apps.ankiweb.net/), téléchargez le fichier de votre langue et ouvrez-le.
+
+| | GitHub | AnkiWeb |
+|---|---|---|
+| English | [jpedlab-jlpt-en.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-en.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1387155911) |
+| 中文 | [jpedlab-jlpt-zh.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/305013964) |
+| 繁體中文 | [jpedlab-jlpt-zh-Hant.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh-Hant.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1207760116) |
+| 한국어 | [jpedlab-jlpt-ko.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ko.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1858568439) |
+| Español | [jpedlab-jlpt-es.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-es.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1425938250) |
+| Français | [jpedlab-jlpt-fr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fr.apkg) |  |
+| Deutsch | [jpedlab-jlpt-de.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-de.apkg) |  |
+| Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
+| ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
+| Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
+
+## S'entraîner au-delà d'Anki
+
+Chaque carte ouvre le même mot sur [JPEdLab](https://jpedlab.com/fr?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1), créé par les mêmes professeurs :
+
+- **L'IA ou un prof vérifie ce mot** : dites-le et recevez un retour de l'IA ou d'un vrai professeur
+- **Touche et trouve le mot** dans une image (sur certaines cartes)
+- **Quiz à 4 choix**
+- **Quiz d'écriture**
+
+Les leçons, les mots et les quiz sont gratuits sur le web, [iPhone](https://apps.apple.com/app/id6769813615) et [Android](https://play.google.com/store/apps/details?id=com.jpedlab).
+
+[N5](https://jpedlab.com/fr/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/fr/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/fr/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/fr/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/fr/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## Mettre à jour
+
+Importez le nouveau fichier par-dessus l'ancien. Votre progression est conservée.
+
+Le JLPT ne publie pas de liste officielle : les niveaux sont approximatifs.
+
+© JPEdLab. Gratuit pour l'étude personnelle et en classe. Merci de ne pas vendre ni republier les paquets.

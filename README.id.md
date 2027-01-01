@@ -1,0 +1,53 @@
+# [JPEdLab] JLPT N5–N1: 6537 kata, gambar & audio
+
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | **Bahasa Indonesia** | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/id?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
+
+**6537 kata untuk JLPT N5–N1, dipilih dan disusun oleh guru bahasa Jepang** dalam 61 tema sehari-hari, dengan arti bahasa Indonesia. Gratis.
+
+![[JPEdLab] JLPT N5–N1: 6537 kata, gambar & audio](images/id.png)
+
+- Gambar dan audio untuk setiap kata
+- Kalimat contoh dengan furigana, audio, dan terjemahan
+- Tiga kata terkait di setiap kartu
+- Dua kartu per kata: Jepang → Indonesia dan Indonesia → Jepang
+- Mode terang dan gelap, di komputer, iPhone, dan Android
+
+## Unduh
+
+Pasang [Anki](https://apps.ankiweb.net/), unduh berkas untuk bahasamu, lalu buka.
+
+| | GitHub | AnkiWeb |
+|---|---|---|
+| English | [jpedlab-jlpt-en.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-en.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1387155911) |
+| 中文 | [jpedlab-jlpt-zh.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/305013964) |
+| 繁體中文 | [jpedlab-jlpt-zh-Hant.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh-Hant.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1207760116) |
+| 한국어 | [jpedlab-jlpt-ko.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ko.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1858568439) |
+| Español | [jpedlab-jlpt-es.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-es.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1425938250) |
+| Français | [jpedlab-jlpt-fr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fr.apkg) |  |
+| Deutsch | [jpedlab-jlpt-de.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-de.apkg) |  |
+| Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
+| ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
+| Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
+
+## Latihan di luar Anki
+
+Setiap kartu membuka kata yang sama di [JPEdLab](https://jpedlab.com/id?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1), dibuat oleh guru yang sama:
+
+- **AI atau guru memeriksa kata ini**: ucapkan dan dapatkan masukan dari AI atau guru sungguhan
+- **Ketuk dan temukan kata** dalam gambar (di sebagian kartu)
+- **Kuis kata 4 pilihan**
+- **Kuis menulis**
+
+Pelajaran, kata, dan kuis gratis di web, [iPhone](https://apps.apple.com/app/id6769813615), dan [Android](https://play.google.com/store/apps/details?id=com.jpedlab).
+
+[N5](https://jpedlab.com/id/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/id/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/id/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/id/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/id/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## Memperbarui
+
+Impor berkas baru di atas yang lama. Kemajuan belajarmu tetap tersimpan.
+
+JLPT tidak menerbitkan daftar kata resmi, jadi levelnya hanya perkiraan.
+
+© JPEdLab. Gratis untuk belajar pribadi dan di kelas. Mohon jangan menjual atau mengunggah ulang dek ini.

@@ -1,0 +1,53 @@
+# [JPEdLab] JLPT N5–N1: 6537 từ, hình ảnh & âm thanh
+
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | **Tiếng Việt**
+
+[![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/vi?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
+
+**6537 từ cho JLPT N5–N1 do giáo viên tiếng Nhật chọn lọc và sắp xếp** theo 61 chủ đề hằng ngày, kèm nghĩa tiếng Việt. Miễn phí.
+
+![[JPEdLab] JLPT N5–N1: 6537 từ, hình ảnh & âm thanh](images/vi.png)
+
+- Mỗi từ đều có hình ảnh và âm thanh
+- Câu ví dụ có furigana, âm thanh và bản dịch
+- Ba từ liên quan trên mỗi thẻ
+- Hai thẻ cho mỗi từ: Nhật → Việt và Việt → Nhật
+- Giao diện sáng và tối, trên máy tính, iPhone và Android
+
+## Tải về
+
+Cài [Anki](https://apps.ankiweb.net/), tải tệp theo ngôn ngữ của bạn rồi mở.
+
+| | GitHub | AnkiWeb |
+|---|---|---|
+| English | [jpedlab-jlpt-en.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-en.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1387155911) |
+| 中文 | [jpedlab-jlpt-zh.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/305013964) |
+| 繁體中文 | [jpedlab-jlpt-zh-Hant.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-zh-Hant.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1207760116) |
+| 한국어 | [jpedlab-jlpt-ko.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ko.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1858568439) |
+| Español | [jpedlab-jlpt-es.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-es.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1425938250) |
+| Français | [jpedlab-jlpt-fr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fr.apkg) |  |
+| Deutsch | [jpedlab-jlpt-de.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-de.apkg) |  |
+| Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
+| ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
+| Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
+
+## Luyện tập ngoài Anki
+
+Mỗi thẻ mở đúng từ đó trên [JPEdLab](https://jpedlab.com/vi?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1), do chính các giáo viên này làm ra:
+
+- **AI hoặc giáo viên kiểm tra từ này**: đọc to và nhận góp ý từ AI hoặc giáo viên thật
+- **Chạm và tìm từ** trong tranh (ở một số thẻ)
+- **Trắc nghiệm từ 4 đáp án**
+- **Bài viết từ**
+
+Bài học, từ vựng và bài quiz miễn phí trên web, [iPhone](https://apps.apple.com/app/id6769813615) và [Android](https://play.google.com/store/apps/details?id=com.jpedlab).
+
+[N5](https://jpedlab.com/vi/jlpt-vocabulary/n5?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N4](https://jpedlab.com/vi/jlpt-vocabulary/n4?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N3](https://jpedlab.com/vi/jlpt-vocabulary/n3?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N2](https://jpedlab.com/vi/jlpt-vocabulary/n2?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) · [N1](https://jpedlab.com/vi/jlpt-vocabulary/n1?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1)
+
+## Cập nhật
+
+Nhập tệp mới đè lên tệp cũ. Tiến độ học vẫn được giữ.
+
+JLPT không công bố danh sách từ chính thức nên cấp độ chỉ mang tính tham khảo.
+
+© JPEdLab. Miễn phí cho tự học và dùng trong lớp. Vui lòng không bán hoặc đăng tải lại.
