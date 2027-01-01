@@ -30,6 +30,31 @@ Installez [Anki](https://apps.ankiweb.net/), téléchargez le fichier de votre l
 | Bahasa Indonesia | [jpedlab-jlpt-id.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-id.apkg) |  |
 | ไทย | [jpedlab-jlpt-th.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-th.apkg) |  |
 | Tiếng Việt | [jpedlab-jlpt-vi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-vi.apkg) |  |
+| Português | [jpedlab-jlpt-pt.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pt.apkg) |  |
+| Русский | [jpedlab-jlpt-ru.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ru.apkg) |  |
+| Українська | [jpedlab-jlpt-uk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uk.apkg) |  |
+| Italiano | [jpedlab-jlpt-it.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-it.apkg) |  |
+| Nederlands | [jpedlab-jlpt-nl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-nl.apkg) |  |
+| Polski | [jpedlab-jlpt-pl.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-pl.apkg) |  |
+| Türkçe | [jpedlab-jlpt-tr.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tr.apkg) |  |
+| العربية | [jpedlab-jlpt-ar.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ar.apkg) |  |
+| فارسی | [jpedlab-jlpt-fa.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fa.apkg) |  |
+| اردو | [jpedlab-jlpt-ur.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ur.apkg) |  |
+| हिन्दी | [jpedlab-jlpt-hi.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-hi.apkg) |  |
+| বাংলা | [jpedlab-jlpt-bn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-bn.apkg) |  |
+| नेपाली | [jpedlab-jlpt-ne.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ne.apkg) |  |
+| සිංහල | [jpedlab-jlpt-si.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-si.apkg) |  |
+| தமிழ் | [jpedlab-jlpt-ta.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ta.apkg) |  |
+| မြန်မာ | [jpedlab-jlpt-my.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-my.apkg) |  |
+| ខ្មែរ | [jpedlab-jlpt-km.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-km.apkg) |  |
+| ລາວ | [jpedlab-jlpt-lo.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-lo.apkg) |  |
+| Filipino | [jpedlab-jlpt-fil.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-fil.apkg) |  |
+| Bahasa Melayu | [jpedlab-jlpt-ms.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ms.apkg) |  |
+| Монгол | [jpedlab-jlpt-mn.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-mn.apkg) |  |
+| Oʻzbekcha | [jpedlab-jlpt-uz.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-uz.apkg) |  |
+| Қазақша | [jpedlab-jlpt-kk.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-kk.apkg) |  |
+| Кыргызча | [jpedlab-jlpt-ky.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-ky.apkg) |  |
+| Тоҷикӣ | [jpedlab-jlpt-tg.apkg](https://github.com/Charliewei1/jlpt-anki-decks/releases/latest/download/jpedlab-jlpt-tg.apkg) |  |
 
 ## S'entraîner au-delà d'Anki
 
