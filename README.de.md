@@ -54,7 +54,7 @@ JPEdLab bringt dir Japanisch von den ersten Wörtern bis JLPT N1 und Business-Ja
 - **Sieh jeden Laut, der noch nicht sitzt**: Eine Japanischlehrkraft hört deine Aufnahme und markiert genau, was du verbessern kannst: lange Vokale, kleines っ, Rhythmus und Tonhöhe.
 - **Wörter in Bildern, Grammatik in Schritten**: Bildszenen · Grammatik-Karte · Karteikarten
 - **Probeprüfungen von N5 bis N1**: Wortschatz · Grammatik · Lesen · Hören
-- **Kanji schreiben. Buddy wachsen lassen.**: Handschrift-Check · Tagesziele · Lernserien
+- **Kanji schreiben. Buddy wachsen lassen**: Handschrift-Check · Tagesziele · Lernserien
 
 Der Kurs Allgemein (9 Stufen, 814 Grammatikpunkte, 7,854 Wörter) und die Alltagsszenen sind kostenlos. Ein Pass schaltet die Kurse für JLPT, Business und Beruf frei, dazu unbegrenztes Üben mit KI und Fragen an Lehrkräfte. Im Browser oder in den Apps für iPhone und Android, mit demselben Konto.
 

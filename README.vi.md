@@ -54,7 +54,7 @@ JPEdLab dạy tiếng Nhật từ những từ đầu tiên đến JLPT N1 và t
 - **Thấy rõ từng âm còn sai**: Giáo viên tiếng Nhật nghe bản ghi âm và chỉ ra chính xác chỗ cần sửa: nguyên âm dài, っ nhỏ, nhịp và cao độ.
 - **Từ vựng qua hình ảnh, ngữ pháp từng bước**: Tranh tình huống · Bản đồ ngữ pháp · Thẻ ghi nhớ
 - **Thi thử từ N5 đến N1**: Từ vựng · Ngữ pháp · Đọc hiểu · Nghe hiểu
-- **Viết kanji. Nuôi Buddy lớn lên.**: Chấm chữ viết tay · Mục tiêu mỗi ngày · Chuỗi ngày học
+- **Viết kanji. Nuôi Buddy lớn lên**: Chấm chữ viết tay · Mục tiêu mỗi ngày · Chuỗi ngày học
 
 Khóa Tổng hợp (9 cấp độ, 814 mẫu ngữ pháp, 7,854 từ vựng) và Tình huống được học miễn phí. Gói học mở các khóa JLPT, kinh doanh và việc làm, luyện AI không giới hạn và hỏi giáo viên. Dùng trên trình duyệt hoặc ứng dụng iPhone, Android với cùng một tài khoản.
 

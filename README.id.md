@@ -54,7 +54,7 @@ JPEdLab mengajarkan bahasa Jepang dari kata pertama sampai JLPT N1 dan bahasa Je
 - **Lihat setiap bunyi yang meleset**: Guru bahasa Jepang mendengarkan rekamanmu dan menandai bagian yang perlu diperbaiki: vokal panjang, っ kecil, ritme, dan nada.
 - **Kosakata lewat gambar, tata bahasa bertahap**: Adegan bergambar · Peta tata bahasa · Kartu hafalan
 - **Simulasi ujian N5 sampai N1**: Kosakata · Tata bahasa · Membaca · Mendengar
-- **Tulis kanji. Besarkan Buddy-mu.**: Cek tulisan tangan · Target harian · Belajar beruntun
+- **Tulis kanji. Besarkan Buddy-mu**: Cek tulisan tangan · Target harian · Belajar beruntun
 
 Kursus Umum (9 level, 814 pola tata bahasa, 7,854 kosakata) dan Situasi gratis. Pass membuka kursus JLPT, bisnis, dan kerja, latihan AI tanpa batas, serta pertanyaan ke guru. Gunakan di browser atau aplikasi iPhone dan Android dengan akun yang sama.
 

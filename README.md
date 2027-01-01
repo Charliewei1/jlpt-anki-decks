@@ -54,7 +54,7 @@ JPEdLab teaches Japanese from first words to JLPT N1 and business Japanese in 9 
 - **See every sound you miss**: A Japanese teacher listens to your recording and marks the exact spot to fix: long vowels, small っ, rhythm and pitch.
 - **Words in pictures, grammar in steps**: Picture scenes · Grammar map · Flashcards
 - **Mock exams, N5 to N1**: Vocabulary · Grammar · Reading · Listening
-- **Write kanji. Grow your Buddy.**: Handwriting check · Daily goals · Streaks
+- **Write kanji. Grow your Buddy**: Handwriting check · Daily goals · Streaks
 
 The General course (9 levels, 814 grammar points, 7,854 words) and Everyday Scenes are free. A pass unlocks the JLPT, business and work courses, unlimited AI practice and teacher questions. Use it in your browser or in the iPhone and Android apps with the same account.
 

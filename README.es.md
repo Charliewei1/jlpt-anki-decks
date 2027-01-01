@@ -54,7 +54,7 @@ JPEdLab enseña japonés desde las primeras palabras hasta el JLPT N1 y el japon
 - **Ve cada sonido que fallas**: Un profesor de japonés escucha tu grabación y marca el punto exacto que corregir: vocales largas, la っ pequeña, el ritmo y el tono.
 - **Palabras con imágenes, gramática paso a paso**: Escenas ilustradas · Mapa de gramática · Tarjetas
 - **Simulacros del N5 al N1**: Vocabulario · Gramática · Lectura · Comprensión auditiva
-- **Escribe kanji. Haz crecer a tu Buddy.**: Corrección de escritura · Metas diarias · Rachas
+- **Escribe kanji. Haz crecer a tu Buddy**: Corrección de escritura · Metas diarias · Rachas
 
 El curso General (9 niveles, 814 puntos de gramática, 7,854 palabras) y Situaciones son gratis. Un pase desbloquea los cursos de JLPT, negocios y trabajo, la práctica ilimitada con IA y las preguntas a profesores. Úsalo en el navegador o en las apps de iPhone y Android con la misma cuenta.
 
