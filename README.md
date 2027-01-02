@@ -1,10 +1,10 @@
 # [JPEdLab] JLPT N5–N1: 6537 words, pictures & audio
 
-**English** | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+**English** | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 languages ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/en?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
-**6537 words for JLPT N5–N1, selected and organised by Japanese teachers** into 61 everyday themes, with English meanings. Free.
+**6537 words for JLPT N5–N1, selected and organised by Japanese teachers** into 61 everyday themes, with English meanings. Free. **35 languages**
 
 ![[JPEdLab] JLPT N5–N1: 6537 words, pictures & audio](images/en.png)
 
@@ -14,7 +14,9 @@
 - Two cards per word: Japanese → English and English → Japanese
 - Light and dark mode, on computer, iPhone and Android
 
-## Download
+<a id="languages"></a>
+
+## Download (35 languages)
 
 Install [Anki](https://apps.ankiweb.net/), download the file for your language and open it.
 

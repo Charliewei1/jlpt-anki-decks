@@ -1,10 +1,10 @@
 # [JPEdLab] JLPT N5–N1 6537 คำ พร้อมรูปภาพและเสียง
 
-[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | **ไทย** | [Tiếng Việt](README.vi.md)
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | **ไทย** | [Tiếng Việt](README.vi.md) | [**35 ภาษา ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/th?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
-**คำศัพท์ JLPT N5–N1 จำนวน 6537 คำ คัดเลือกและเรียบเรียงโดยครูสอนภาษาญี่ปุ่น** จัดเป็น 61 หัวข้อในชีวิตประจำวัน พร้อมความหมายภาษาไทย ใช้ฟรี
+**คำศัพท์ JLPT N5–N1 จำนวน 6537 คำ คัดเลือกและเรียบเรียงโดยครูสอนภาษาญี่ปุ่น** จัดเป็น 61 หัวข้อในชีวิตประจำวัน พร้อมความหมายภาษาไทย ใช้ฟรี **35 ภาษา**
 
 ![[JPEdLab] JLPT N5–N1 6537 คำ พร้อมรูปภาพและเสียง](images/th.png)
 
@@ -14,7 +14,9 @@
 - คำละ 2 การ์ด: ญี่ปุ่น → ไทย และ ไทย → ญี่ปุ่น
 - โหมดสว่างและมืด ใช้ได้ทั้งคอมพิวเตอร์ iPhone และ Android
 
-## ดาวน์โหลด
+<a id="languages"></a>
+
+## ดาวน์โหลด (35 ภาษา)
 
 ติดตั้ง [Anki](https://apps.ankiweb.net/) แล้วดาวน์โหลดไฟล์ภาษาของคุณและเปิดไฟล์
 

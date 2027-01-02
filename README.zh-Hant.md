@@ -1,10 +1,10 @@
 # 【JPEdLab】JLPT N5–N1 精選 6537 字（圖片・發音・例句）
 
-[English](README.md) | [中文](README.zh.md) | **繁體中文** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+[English](README.md) | [中文](README.zh.md) | **繁體中文** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 種語言 ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/zh-Hant?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
-**日語老師精選整理的 JLPT N5–N1 單字 6537 個**，依 61 個生活主題排列，附繁體中文解釋，免費使用。
+**日語老師精選整理的 JLPT N5–N1 單字 6537 個**，依 61 個生活主題排列，附繁體中文解釋，免費使用。 **35 種語言**
 
 ![【JPEdLab】JLPT N5–N1 精選 6537 字（圖片・發音・例句）](images/zh-Hant.png)
 
@@ -14,7 +14,9 @@
 - 每個單字兩張卡片：日文→中文、中文→日文
 - 支援淺色和深色模式，電腦、iPhone、Android 都能用
 
-## 下載
+<a id="languages"></a>
+
+## 下載 (35 種語言)
 
 先安裝 [Anki](https://apps.ankiweb.net/)，再下載對應語言的檔案並打開。
 

@@ -1,10 +1,10 @@
 # [JPEdLab] JLPT N5–N1 엄선 단어 6537개 (그림・음성・예문)
 
-[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | **한국어** | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | **한국어** | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35개 언어 ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/ko?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
-**일본어 선생님이 고르고 정리한 JLPT N5–N1 단어 6537개**를 61개 생활 주제로 나누고 한국어 뜻을 붙였습니다. 무료입니다.
+**일본어 선생님이 고르고 정리한 JLPT N5–N1 단어 6537개**를 61개 생활 주제로 나누고 한국어 뜻을 붙였습니다. 무료입니다. **35개 언어**
 
 ![[JPEdLab] JLPT N5–N1 엄선 단어 6537개 (그림・음성・예문)](images/ko.png)
 
@@ -14,7 +14,9 @@
 - 단어마다 카드 2장: 일본어→한국어, 한국어→일본어
 - 라이트·다크 모드, 컴퓨터·iPhone·Android 지원
 
-## 다운로드
+<a id="languages"></a>
+
+## 다운로드 (35개 언어)
 
 [Anki](https://apps.ankiweb.net/)를 설치하고, 언어에 맞는 파일을 내려받아 여세요.
 

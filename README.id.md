@@ -1,10 +1,10 @@
 # [JPEdLab] JLPT N5–N1: 6537 kata, gambar & audio
 
-[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | **Bahasa Indonesia** | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | **Bahasa Indonesia** | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 bahasa ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/id?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
-**6537 kata untuk JLPT N5–N1, dipilih dan disusun oleh guru bahasa Jepang** dalam 61 tema sehari-hari, dengan arti bahasa Indonesia. Gratis.
+**6537 kata untuk JLPT N5–N1, dipilih dan disusun oleh guru bahasa Jepang** dalam 61 tema sehari-hari, dengan arti bahasa Indonesia. Gratis. **35 bahasa**
 
 ![[JPEdLab] JLPT N5–N1: 6537 kata, gambar & audio](images/id.png)
 
@@ -14,7 +14,9 @@
 - Dua kartu per kata: Jepang → Indonesia dan Indonesia → Jepang
 - Mode terang dan gelap, di komputer, iPhone, dan Android
 
-## Unduh
+<a id="languages"></a>
+
+## Unduh (35 bahasa)
 
 Pasang [Anki](https://apps.ankiweb.net/), unduh berkas untuk bahasamu, lalu buka.
 
