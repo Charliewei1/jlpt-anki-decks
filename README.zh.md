@@ -1,6 +1,6 @@
 # 【JPEdLab】JLPT N5–N1 精选 6537 词（图片・发音・例句）
 
-[English](README.md) | **中文** | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 种语言 ↓**](#languages)
+[English](README.md) | **中文** | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Türkçe](README.tr.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [اردو](README.ur.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) | [नेपाली](README.ne.md) | [සිංහල](README.si.md) | [தமிழ்](README.ta.md) | [မြန်မာ](README.my.md) | [ខ្មែរ](README.km.md) | [ລາວ](README.lo.md) | [Filipino](README.fil.md) | [Bahasa Melayu](README.ms.md) | [Монгол](README.mn.md) | [Oʻzbekcha](README.uz.md) | [Қазақша](README.kk.md) | [Кыргызча](README.ky.md) | [Тоҷикӣ](README.tg.md) | [**35 种语言 ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/zh?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
@@ -75,7 +75,7 @@
 
 ![JPEdLab](images/jpedlab-zh.png)
 
-JPEdLab 的免费日语课程共 9 个级别，从第一句话学到 JLPT N1 和商务日语，包含 814 个语法点和 7,854 个单词。还可以和 AI 练习对话，并获得日语老师的点评。
+JPEdLab 的免费日语课程共 9 个级别，从第一句话学到 JLPT N1 和商务日语，包含 814 个语法点和 7854 个单词。还可以和 AI 练习对话，并获得日语老师的点评。
 
 - **每个目标，都有对应课程**: 从第一个单词到 JLPT N1、商务日语和在日生活。
 - **每个发音问题都看得见**: 日语老师会听你的录音，标出需要改进的具体位置：长音、促音っ、节奏和音调。
@@ -83,7 +83,7 @@ JPEdLab 的免费日语课程共 9 个级别，从第一句话学到 JLPT N1 和
 - **N5 到 N1 模拟考试**: 文字词汇 · 语法 · 阅读 · 听力
 - **手写汉字，养成你的 Buddy**: 手写批改 · 每日目标 · 连续打卡
 
-综合课程（9 个级别、814 个语法点、7,854 个单词）和生活场景课程免费。开通会员可解锁 JLPT、商务和职场课程，并享有无限 AI 练习和老师提问。 在浏览器或 iPhone、Android App 中用同一个账号学习。
+综合课程（9 个级别、814 个语法点、7854 个单词）和生活场景课程免费。开通会员可解锁 JLPT、商务和职场课程，并享有无限 AI 练习和老师提问。 在浏览器或 iPhone、Android App 中用同一个账号学习。
 
 **中国大陆用户**请使用 JPEdLab 中国版：[官网](https://jpedlab.manab.cn/) ｜ [iPhone](https://apps.apple.com/cn/app/id6794184655) ｜ [安卓下载](https://jpedlab.manab.cn/download/)
 

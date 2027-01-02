@@ -1,6 +1,6 @@
 # [JPEdLab] JLPT N5–N1 : 6537 mots, images et audio
 
-[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | **Français** | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 langues ↓**](#languages)
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | **Français** | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Türkçe](README.tr.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [اردو](README.ur.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) | [नेपाली](README.ne.md) | [සිංහල](README.si.md) | [தமிழ்](README.ta.md) | [မြန်မာ](README.my.md) | [ខ្មែរ](README.km.md) | [ລາວ](README.lo.md) | [Filipino](README.fil.md) | [Bahasa Melayu](README.ms.md) | [Монгол](README.mn.md) | [Oʻzbekcha](README.uz.md) | [Қазақша](README.kk.md) | [Кыргызча](README.ky.md) | [Тоҷикӣ](README.tg.md) | [**35 langues ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/fr?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
@@ -75,7 +75,7 @@ Chaque carte ouvre le même mot sur [JPEdLab](https://jpedlab.com/fr?utm_source=
 
 ![JPEdLab](images/jpedlab-fr.png)
 
-JPEdLab enseigne le japonais des premiers mots jusqu’au JLPT N1 et au japonais des affaires en 9 niveaux gratuits, avec 814 points de grammaire et 7,854 mots. Pratiquez la conversation avec l’IA et recevez les retours de professeurs.
+JPEdLab enseigne le japonais des premiers mots jusqu’au JLPT N1 et au japonais des affaires en 9 niveaux gratuits, avec 814 points de grammaire et 7854 mots. Pratiquez la conversation avec l’IA et recevez les retours de professeurs.
 
 - **Un cours pour chaque objectif**: Des premiers mots au JLPT N1, au japonais des affaires et à la vie au Japon.
 - **Voyez chaque son à corriger**: Un professeur de japonais écoute votre enregistrement et indique précisément quoi corriger : voyelles longues, petit っ, rythme et intonation.
@@ -83,7 +83,7 @@ JPEdLab enseigne le japonais des premiers mots jusqu’au JLPT N1 et au japonais
 - **Examens blancs du N5 au N1**: Vocabulaire · Grammaire · Lecture · Écoute
 - **Écrivez des kanji. Faites grandir Buddy**: Correction de l’écriture · Objectifs du jour · Séries
 
-Le cours Général (9 niveaux, 814 points de grammaire, 7,854 mots) et Situations sont gratuits. Un pass débloque les cours JLPT, affaires et travail, la pratique illimitée avec l’IA et les questions aux professeurs. Utilisez-le dans le navigateur ou dans les apps iPhone et Android avec le même compte.
+Le cours Général (9 niveaux, 814 points de grammaire, 7854 mots) et Situations sont gratuits. Un pass débloque les cours JLPT, affaires et travail, la pratique illimitée avec l’IA et les questions aux professeurs. Utilisez-le dans le navigateur ou dans les apps iPhone et Android avec le même compte.
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/fr?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 

@@ -1,6 +1,6 @@
 # [JPEdLab] JLPT N5–N1: 6537 từ, hình ảnh & âm thanh
 
-[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | **Tiếng Việt** | [**35 ngôn ngữ ↓**](#languages)
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | **Tiếng Việt** | [Português](README.pt.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Türkçe](README.tr.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [اردو](README.ur.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) | [नेपाली](README.ne.md) | [සිංහල](README.si.md) | [தமிழ்](README.ta.md) | [မြန်မာ](README.my.md) | [ខ្មែរ](README.km.md) | [ລາວ](README.lo.md) | [Filipino](README.fil.md) | [Bahasa Melayu](README.ms.md) | [Монгол](README.mn.md) | [Oʻzbekcha](README.uz.md) | [Қазақша](README.kk.md) | [Кыргызча](README.ky.md) | [Тоҷикӣ](README.tg.md) | [**35 ngôn ngữ ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/vi?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
@@ -75,7 +75,7 @@ Mỗi thẻ mở đúng từ đó trên [JPEdLab](https://jpedlab.com/vi?utm_sou
 
 ![JPEdLab](images/jpedlab-vi.png)
 
-JPEdLab dạy tiếng Nhật từ những từ đầu tiên đến JLPT N1 và tiếng Nhật thương mại qua 9 cấp độ miễn phí, với 814 mẫu ngữ pháp và 7,854 từ vựng. Luyện hội thoại cùng AI và nhận góp ý từ giáo viên tiếng Nhật.
+JPEdLab dạy tiếng Nhật từ những từ đầu tiên đến JLPT N1 và tiếng Nhật thương mại qua 9 cấp độ miễn phí, với 814 mẫu ngữ pháp và 7854 từ vựng. Luyện hội thoại cùng AI và nhận góp ý từ giáo viên tiếng Nhật.
 
 - **Khóa học cho mọi mục tiêu**: Từ những từ đầu tiên đến JLPT N1, tiếng Nhật thương mại và cuộc sống ở Nhật.
 - **Thấy rõ từng âm còn sai**: Giáo viên tiếng Nhật nghe bản ghi âm và chỉ ra chính xác chỗ cần sửa: nguyên âm dài, っ nhỏ, nhịp và cao độ.
@@ -83,7 +83,7 @@ JPEdLab dạy tiếng Nhật từ những từ đầu tiên đến JLPT N1 và t
 - **Thi thử từ N5 đến N1**: Từ vựng · Ngữ pháp · Đọc hiểu · Nghe hiểu
 - **Viết kanji. Nuôi Buddy lớn lên**: Chấm chữ viết tay · Mục tiêu mỗi ngày · Chuỗi ngày học
 
-Khóa Tổng hợp (9 cấp độ, 814 mẫu ngữ pháp, 7,854 từ vựng) và Tình huống được học miễn phí. Gói học mở các khóa JLPT, kinh doanh và việc làm, luyện AI không giới hạn và hỏi giáo viên. Dùng trên trình duyệt hoặc ứng dụng iPhone, Android với cùng một tài khoản.
+Khóa Tổng hợp (9 cấp độ, 814 mẫu ngữ pháp, 7854 từ vựng) và Tình huống được học miễn phí. Gói học mở các khóa JLPT, kinh doanh và việc làm, luyện AI không giới hạn và hỏi giáo viên. Dùng trên trình duyệt hoặc ứng dụng iPhone, Android với cùng một tài khoản.
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/vi?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 

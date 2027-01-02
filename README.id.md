@@ -1,6 +1,6 @@
 # [JPEdLab] JLPT N5–N1: 6537 kata, gambar & audio
 
-[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | **Bahasa Indonesia** | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 bahasa ↓**](#languages)
+[English](README.md) | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | **Bahasa Indonesia** | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Türkçe](README.tr.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [اردو](README.ur.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) | [नेपाली](README.ne.md) | [සිංහල](README.si.md) | [தமிழ்](README.ta.md) | [မြန်မာ](README.my.md) | [ខ្មែរ](README.km.md) | [ລາວ](README.lo.md) | [Filipino](README.fil.md) | [Bahasa Melayu](README.ms.md) | [Монгол](README.mn.md) | [Oʻzbekcha](README.uz.md) | [Қазақша](README.kk.md) | [Кыргызча](README.ky.md) | [Тоҷикӣ](README.tg.md) | [**35 bahasa ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/id?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
@@ -75,7 +75,7 @@ Setiap kartu membuka kata yang sama di [JPEdLab](https://jpedlab.com/id?utm_sour
 
 ![JPEdLab](images/jpedlab-id.png)
 
-JPEdLab mengajarkan bahasa Jepang dari kata pertama sampai JLPT N1 dan bahasa Jepang bisnis dalam 9 level gratis, dengan 814 pola tata bahasa dan 7,854 kosakata. Berlatih percakapan dengan AI dan dapatkan masukan dari guru.
+JPEdLab mengajarkan bahasa Jepang dari kata pertama sampai JLPT N1 dan bahasa Jepang bisnis dalam 9 level gratis, dengan 814 pola tata bahasa dan 7854 kosakata. Berlatih percakapan dengan AI dan dapatkan masukan dari guru.
 
 - **Kursus untuk setiap tujuan**: Dari kata pertama sampai JLPT N1, bahasa Jepang bisnis, dan hidup di Jepang.
 - **Lihat setiap bunyi yang meleset**: Guru bahasa Jepang mendengarkan rekamanmu dan menandai bagian yang perlu diperbaiki: vokal panjang, っ kecil, ritme, dan nada.
@@ -83,7 +83,7 @@ JPEdLab mengajarkan bahasa Jepang dari kata pertama sampai JLPT N1 dan bahasa Je
 - **Simulasi ujian N5 sampai N1**: Kosakata · Tata bahasa · Membaca · Mendengar
 - **Tulis kanji. Besarkan Buddy-mu**: Cek tulisan tangan · Target harian · Belajar beruntun
 
-Kursus Umum (9 level, 814 pola tata bahasa, 7,854 kosakata) dan Situasi gratis. Pass membuka kursus JLPT, bisnis, dan kerja, latihan AI tanpa batas, serta pertanyaan ke guru. Gunakan di browser atau aplikasi iPhone dan Android dengan akun yang sama.
+Kursus Umum (9 level, 814 pola tata bahasa, 7854 kosakata) dan Situasi gratis. Pass membuka kursus JLPT, bisnis, dan kerja, latihan AI tanpa batas, serta pertanyaan ke guru. Gunakan di browser atau aplikasi iPhone dan Android dengan akun yang sama.
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/id?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 

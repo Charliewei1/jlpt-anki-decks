@@ -1,6 +1,6 @@
 # 【JPEdLab】JLPT N5–N1 精選 6537 字（圖片・發音・例句）
 
-[English](README.md) | [中文](README.zh.md) | **繁體中文** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 種語言 ↓**](#languages)
+[English](README.md) | [中文](README.zh.md) | **繁體中文** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Türkçe](README.tr.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [اردو](README.ur.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) | [नेपाली](README.ne.md) | [සිංහල](README.si.md) | [தமிழ்](README.ta.md) | [မြန်မာ](README.my.md) | [ខ្មែរ](README.km.md) | [ລາວ](README.lo.md) | [Filipino](README.fil.md) | [Bahasa Melayu](README.ms.md) | [Монгол](README.mn.md) | [Oʻzbekcha](README.uz.md) | [Қазақша](README.kk.md) | [Кыргызча](README.ky.md) | [Тоҷикӣ](README.tg.md) | [**35 種語言 ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/zh-Hant?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
@@ -75,7 +75,7 @@
 
 ![JPEdLab](images/jpedlab-zh-Hant.png)
 
-JPEdLab 的免費日語課程共 9 個級別，從第一句話學到 JLPT N1 與商務日語，包含 814 個文法點和 7,854 個單字。還能和 AI 練習會話，並獲得日語老師的點評。
+JPEdLab 的免費日語課程共 9 個級別，從第一句話學到 JLPT N1 與商務日語，包含 814 個文法點和 7854 個單字。還能和 AI 練習會話，並獲得日語老師的點評。
 
 - **每個目標，都有對應課程**: 從第一個單字到 JLPT N1、商務日語和在日生活。
 - **每個發音問題都看得見**: 日語老師會聽你的錄音，標出需要改進的具體位置：長音、促音っ、節奏和音調。
@@ -83,7 +83,7 @@ JPEdLab 的免費日語課程共 9 個級別，從第一句話學到 JLPT N1 與
 - **N5 到 N1 模擬考**: 文字語彙 · 文法 · 閱讀 · 聽力
 - **手寫漢字，養成你的 Buddy**: 手寫批改 · 每日目標 · 連續打卡
 
-綜合課程（9 個級別、814 個文法點、7,854 個單字）和生活場景課程免費。開通會員可解鎖 JLPT、商務與職場課程，並享有無限 AI 練習和老師提問。 在瀏覽器或 iPhone、Android App 中使用同一個帳號學習。
+綜合課程（9 個級別、814 個文法點、7854 個單字）和生活場景課程免費。開通會員可解鎖 JLPT、商務與職場課程，並享有無限 AI 練習和老師提問。 在瀏覽器或 iPhone、Android App 中使用同一個帳號學習。
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/zh-Hant?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 

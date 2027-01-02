@@ -1,6 +1,6 @@
 # [JPEdLab] JLPT N5–N1: 6537 words, pictures & audio
 
-**English** | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [**35 languages ↓**](#languages)
+**English** | [中文](README.zh.md) | [繁體中文](README.zh-Hant.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [Українська](README.uk.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [Polski](README.pl.md) | [Türkçe](README.tr.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [اردو](README.ur.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) | [नेपाली](README.ne.md) | [සිංහල](README.si.md) | [தமிழ்](README.ta.md) | [မြန်မာ](README.my.md) | [ខ្មែរ](README.km.md) | [ລາວ](README.lo.md) | [Filipino](README.fil.md) | [Bahasa Melayu](README.ms.md) | [Монгол](README.mn.md) | [Oʻzbekcha](README.uz.md) | [Қазақша](README.kk.md) | [Кыргызча](README.ky.md) | [Тоҷикӣ](README.tg.md) | [**35 languages ↓**](#languages)
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/en?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
@@ -75,7 +75,7 @@ Every card opens the same word on [JPEdLab](https://jpedlab.com/en?utm_source=gi
 
 ![JPEdLab](images/jpedlab-en.png)
 
-JPEdLab teaches Japanese from first words to JLPT N1 and business Japanese in 9 free levels, with 814 grammar points and 7,854 words. Practise speaking with AI and get feedback from Japanese teachers.
+JPEdLab teaches Japanese from first words to JLPT N1 and business Japanese in 9 free levels, with 814 grammar points and 7854 words. Practise speaking with AI and get feedback from Japanese teachers.
 
 - **A course for every goal**: First words to JLPT N1, business Japanese and life in Japan.
 - **See every sound you miss**: A Japanese teacher listens to your recording and marks the exact spot to fix: long vowels, small っ, rhythm and pitch.
@@ -83,7 +83,7 @@ JPEdLab teaches Japanese from first words to JLPT N1 and business Japanese in 9 
 - **Mock exams, N5 to N1**: Vocabulary · Grammar · Reading · Listening
 - **Write kanji. Grow your Buddy**: Handwriting check · Daily goals · Streaks
 
-The General course (9 levels, 814 grammar points, 7,854 words) and Everyday Scenes are free. A pass unlocks the JLPT, business and work courses, unlimited AI practice and teacher questions. Use it in your browser or in the iPhone and Android apps with the same account.
+The General course (9 levels, 814 grammar points, 7854 words) and Everyday Scenes are free. A pass unlocks the JLPT, business and work courses, unlimited AI practice and teacher questions. Use it in your browser or in the iPhone and Android apps with the same account.
 
 [![JPEdLab Web](https://img.shields.io/badge/JPEdLab-Web-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jpedlab.com/en?utm_source=github&utm_medium=deck&utm_campaign=jlpt-n5-n1) [![App Store iPhone](https://img.shields.io/badge/App%20Store-iPhone-111827?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6769813615) [![Google Play Android](https://img.shields.io/badge/Google%20Play-Android-16a34a?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpedlab)
 
